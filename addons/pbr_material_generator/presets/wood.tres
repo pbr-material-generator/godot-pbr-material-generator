@@ -1,0 +1,21 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://addons/pbr_material_generator/pipeline/recipe.gd" id="1_ds52d"]
+
+[resource]
+script = ExtResource("1_ds52d")
+stage_values = {
+"height_stage": {
+"fine_detail": 0.3,
+"joint_depth": 0.2,
+"large_forms": 0.3,
+"medium_forms": 0.6,
+"small_detail": 0.5
+},
+"normal_stage": {
+"strength": 0.0013
+},
+"orm_stage": {
+"roughness": 0.55
+}
+}
